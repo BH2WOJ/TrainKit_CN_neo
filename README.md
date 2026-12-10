@@ -29,6 +29,7 @@
   * **[WTraffic / Screensaver and Vehicle Picture Collection](https://pc2.pxtr.de/D/index.htm?page=/D/intro.htm)** — 提供欧洲及多国机车车辆像素画素材
   * *以上第三方扩展车辆素材之版权均归各原作者所有。*
 * **开源协议：** 本仓库修改与扩展代码采用 **GNU General Public License v3.0 (GPL-3.0)** 协议发布，二次分发或修改时请保留原作者版权信息。
+该程序目前需要依托原作者的图像素材运行，请前往原作者官网下载
 * **下载：** **[📥 点击此处前往 Releases 页面下载](https://github.com/BH2WOJ/TrainKit_CN_neo/releases)**
 ---
 <a name="日本語"></a>
