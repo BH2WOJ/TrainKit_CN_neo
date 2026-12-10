@@ -1,40 +1,8 @@
-# Opaku's Train Kit - Improved Edition (2D Web Railway Simulation)
-# Opaku's Train Kit · 改良版（2D 网页动态铁路模拟器）
-# Opaku's Train Kit · 改良版（2D Web 鉄道シミュレーター）
+# Opaku's Train Kit · 改良版（2D 网页动态铁路模拟器）/ 改良版（2D Web 鉄道シミュレーター）
 
-[English](#english) | [简体中文](#简体中文) | [日本語](#日本語)
+ [简体中文](#简体中文) | [日本語](#日本語)
 
 ---
-
-<a name="english"></a>
-## 🚂 English Introduction
-
-An improved, UTF-8 standardized, and modernized edition of the classic 2D pixel-art web railway simulation engine **"Opaku's Train Kit"** (originally created by Mr. Opaku / Sonobe Souan).
-
-### ✨ Key Improvements & Roadmap
-1. **Site-Wide UTF-8 Standardization & Modern Browser Optimization:**
-   * Upgraded all source files and manuals to **UTF-8** encoding with full Simplified Chinese localization, eliminating legacy Shift-JIS encoding issues across modern platforms.
-   * Cleaned up legacy Netscape 4 / early Internet Explorer proprietary code for smooth, reliable performance on modern Chromium, Firefox, and Safari browsers.
-2. **Reconstruction Roadmap for Official "Development Plans":**
-   * Future updates will progressively reconstruct and implement the unrealized plans documented in the *"Development Room - Scheduled Development Info" (開発室 - 開発予定情報)* section of the [Official Opaku's Train Kit Website](https://opaku.la.coocan.jp/zigzag/railway/).
-
-### 🚀 Quick Start
-1. Download this repository to your local computer, or deploy directly via **GitHub Pages** for online access.
-2. Open the main index page or any individual simulator page directly in a modern web browser.
-3. **Custom Configuration:** Open any simulator webpage in a text editor and adjust the train formations, station layouts, or traffic direction rules by following the Chinese comments in the settings section.
-
-### 🙏 Credits & License
-* **Original Engine & Base Pixel Art:** Copyright © 1999–2027 **Mr. Opaku (Sonobe Souan) — Authorized by Opakudou（おぱく堂許可済）**.
-  [Official Website](https://opaku.la.coocan.jp/zigzag/railway/)
-* **Third-Party Extended Rolling Stock & Pixel Art:**
-  * **[あとりえ　とき　--Atelier Toki--（ゆめじ）](https://at-toki.chips.jp/)** — Extended rolling stock assets.
-  * **TrainKit@HK（Ming）** — Extended rolling stock assets.
-  * **[WTraffic / Screensaver and Vehicle Picture Collection](https://pc2.pxtr.de/D/index.htm?page=/D/intro.htm)** — European and international locomotive/rolling stock pixel art assets.
-  * *All third-party rolling stock assets remain the copyright of their respective original creators.*
-* **License:** Distributed under the **GNU General Public License v3.0 (GPL-3.0)**. Please retain original author attributions when redistributing or modifying.
-
----
-
 <a name="简体中文"></a>
 ## 🚂 简体中文介绍
 
