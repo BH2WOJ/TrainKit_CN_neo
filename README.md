@@ -17,7 +17,6 @@ An improved, UTF-8 standardized, and modernized edition of the classic 2D pixel-
    * Cleaned up legacy Netscape 4 / early Internet Explorer proprietary code for smooth, reliable performance on modern Chromium, Firefox, and Safari browsers.
 2. **Reconstruction Roadmap for Official "Development Plans":**
    * Future updates will progressively reconstruct and implement the unrealized plans documented in the *"Development Room - Scheduled Development Info" (開発室 - 開発予定情報)* section of the [Official Opaku's Train Kit Website](https://opaku.la.coocan.jp/zigzag/railway/).
-   * **Completed:** Right-Hand Traffic adaptation for the quadruple-track station simulator **`A04`**.
 
 ### 🚀 Quick Start
 1. Download this repository to your local computer, or deploy directly via **GitHub Pages** for online access.
@@ -47,7 +46,6 @@ An improved, UTF-8 standardized, and modernized edition of the classic 2D pixel-
    * 清理了过时的 Netscape 4 及早期 IE 浏览器专有兼容代码，确保在 Chrome、Edge、Firefox、Safari 等现代浏览器中流畅稳定运行。
 2. **官网「开发预定情报」计划重构路线：**
    * 未来将逐步对[原作者官网](https://opaku.la.coocan.jp/zigzag/railway/)「开发室 - 开发预定情报（開発室 - 開発予定情報）」中记载的未完成构想进行代码重构与实装。
-   * **当前已完成：** 四线车站模拟器 **`A04` 的右侧通行适配改造**。
 
 ### 🚀 快速使用指南
 1. 下载本仓库至本地，或通过 **GitHub Pages** 开启在线网页托管即可直接运行。
@@ -77,7 +75,6 @@ An improved, UTF-8 standardized, and modernized edition of the classic 2D pixel-
    * 古い Netscape 4 や初期の Internet Explorer 向けの独自互換コードを整理し、Chrome・Edge・Firefox・Safari などの最新ブラウザで軽快かつ安定して動作するよう最適化しています。
 2. **公式サイト「開発予定情報」の再構築ロードマップ：**
    * 今後、[原作者公式サイト](https://opaku.la.coocan.jp/zigzag/railway/)の「開発室 - 開発予定情報」に記載されていた未実装の構想を順次コード再構築・実装していく予定です。
-   * **現在完了済み：** 複々線駅シミュレーター **`A04` の右側通行対応**。
 
 ### 🚀 クイックスタート（使い方）
 1. 本リポジトリをローカル環境にダウンロードするか、**GitHub Pages** を有効にしてオンライン上で直接実行できます。
